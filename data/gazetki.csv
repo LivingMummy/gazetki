@@ -11,6 +11,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 539256,Biedronka,Produkty do Air Fryera - przegląd cen,2026-11-27,2026-11-30,11,10,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539256/
 539061,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-11-27,,19,18,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539061/
 538014,Biedronka,Zakupowe Inspiracje w Biedronce,2026-11-27,,18,17,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/538014/
+539577,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,110,614,2026-11-28,2026-11-28,https://blix.pl/sklep/lidl/gazetka/539577/
 539121,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,110,614,2026-11-27,2026-11-28,https://blix.pl/sklep/lidl/gazetka/539121/
 538761,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,110,626,2026-11-26,2026-11-27,https://blix.pl/sklep/lidl/gazetka/538761/
 538635,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,108,623,2026-11-25,2026-11-26,https://blix.pl/sklep/lidl/gazetka/538635/
@@ -21,6 +22,8 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 538275,Kaufland,Świąteczne dekoracje,2026-11-26,2026-12-02,47,271,2026-11-24,2026-11-28,https://blix.pl/sklep/kaufland/gazetka/538275/
 537945,Kaufland,Gazetka Tygodnia,2026-11-26,2026-12-02,71,665,2026-11-24,2026-11-28,https://blix.pl/sklep/kaufland/gazetka/537945/
 537942,Kaufland,Oferta Kaufland - Non Food,2026-11-26,2026-12-09,21,132,2026-11-24,2026-11-28,https://blix.pl/sklep/kaufland/gazetka/537942/
+539541,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-11-26,2026-12-02,105,895,2026-11-28,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539541/
+539538,Biedronka,Od czwartku,2026-11-26,2026-12-02,105,887,2026-11-28,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539538/
 539112,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-11-26,2026-12-02,102,927,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539112/
 539091,Biedronka,Od czwartku,2026-11-26,2026-12-02,102,919,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539091/
 539013,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-11-26,2026-12-02,104,943,2026-11-27,2026-11-27,https://blix.pl/sklep/biedronka/gazetka/539013/
@@ -32,6 +35,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 538689,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-11-26,2026-12-02,92,923,2026-11-26,2026-11-26,https://blix.pl/sklep/biedronka/gazetka/538689/
 538686,Biedronka,Od czwartku,2026-11-26,2026-12-02,92,924,2026-11-26,2026-11-26,https://blix.pl/sklep/biedronka/gazetka/538686/
 538632,Biedronka,Produkty na świąteczne wypieki - przegląd cen,2026-11-26,2026-11-28,14,23,2026-11-26,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/538632/
+539535,Biedronka,Black Week,2026-11-25,2026-11-28,11,80,2026-11-28,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539535/
 539118,Biedronka,Black Week,2026-11-25,2026-11-28,8,75,2026-11-27,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/539118/
 539007,Biedronka,Black Week,2026-11-25,2026-11-28,9,120,2026-11-27,2026-11-27,https://blix.pl/sklep/biedronka/gazetka/539007/
 538851,Biedronka,Black Week,2026-11-25,2026-11-28,8,120,2026-11-26,2026-11-26,https://blix.pl/sklep/biedronka/gazetka/538851/
