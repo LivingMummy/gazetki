@@ -1,61 +1,75 @@
 gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobranie,url
+541182,Lidl,Katalog,2026-12-07,2026-12-13,72,170,2026-12-05,2026-12-05,https://blix.pl/sklep/lidl/gazetka/541182/
 540966,Lidl,Katalog,2026-12-07,2026-12-13,70,169,2026-12-04,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540966/
 540216,Lidl,Katalog,2026-12-07,2026-12-13,70,169,2026-12-02,2026-12-03,https://blix.pl/sklep/lidl/gazetka/540216/
 539628,Lidl,Katalog,2026-12-07,2026-12-13,71,171,2026-11-30,2026-11-30,https://blix.pl/sklep/lidl/gazetka/539628/
+541407,Kaufland,Mocny Start,2026-12-07,2026-12-09,37,368,2026-12-05,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/541407/
+541266,Kaufland,Oferta Kaufland - SUPER WEEKEND,2026-12-05,2026-12-06,31,249,2026-12-05,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/541266/
+541135,Biedronka,"Hity i inspiracje, od 05.12",2026-12-05,2026-12-23,53,293,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541135/
+541485,Biedronka,Tani Weekend,2026-12-04,2026-12-06,8,62,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541485/
+541272,Biedronka,Słodycze na mikołajki - przegląd cen,2026-12-04,2026-12-07,12,10,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541272/
+541185,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-12-04,,19,18,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541185/
+541173,Biedronka,Zakupowe Inspiracje w Biedronce,2026-12-04,,20,19,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541173/
 541125,Biedronka,Tani weekend,2026-12-04,2026-12-06,3,52,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/541125/
+541494,Lidl,Oferta od czwartku,2026-12-03,2026-12-06,103,607,2026-12-05,2026-12-05,https://blix.pl/sklep/lidl/gazetka/541494/
 540957,Lidl,Oferta od czwartku,2026-12-03,2026-12-06,107,607,2026-12-04,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540957/
 540696,Lidl,Oferta od czwartku,2026-12-03,2026-12-06,106,605,2026-12-03,2026-12-03,https://blix.pl/sklep/lidl/gazetka/540696/
+541473,Kaufland,Gazetka Tygodnia,2026-12-03,2026-12-09,71,658,2026-12-05,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/541473/
 540555,Kaufland,Gazetka Tygodnia,2026-12-03,2026-12-09,71,660,2026-12-03,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540555/
-540165,Kaufland,Oferta Kaufland - Non Food,2026-12-03,2026-12-16,19,151,2026-12-02,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540165/
-540102,Kaufland,Świąteczne dekoracje,2026-12-03,2026-12-09,47,269,2026-12-02,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540102/
+540165,Kaufland,Oferta Kaufland - Non Food,2026-12-03,2026-12-16,19,151,2026-12-02,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/540165/
+540102,Kaufland,Świąteczne dekoracje,2026-12-03,2026-12-09,47,269,2026-12-02,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/540102/
 539958,Kaufland,Gazetka Tygodnia,2026-12-03,2026-12-09,71,662,2026-12-02,2026-12-02,https://blix.pl/sklep/kaufland/gazetka/539958/
+541491,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-12-03,2026-12-09,96,797,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541491/
+541488,Biedronka,Od czwartku,2026-12-03,2026-12-09,96,808,2026-12-05,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/541488/
 541131,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-12-03,2026-12-09,92,799,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/541131/
 541128,Biedronka,Od czwartku,2026-12-03,2026-12-09,92,809,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/541128/
-540921,Biedronka,Przeliczamy promocje!,2026-12-03,2026-12-06,11,14,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540921/
-540792,Biedronka,Biedronkowe oszczędności od czwartku,2026-12-03,,23,81,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540792/
-540783,Biedronka,Drogeria,2026-12-03,2026-12-13,21,103,2026-12-03,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540783/
-540780,Biedronka,K-beauty,2026-12-03,2026-12-09,14,30,2026-12-03,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540780/
+540921,Biedronka,Przeliczamy promocje!,2026-12-03,2026-12-06,11,14,2026-12-04,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540921/
+540792,Biedronka,Biedronkowe oszczędności od czwartku,2026-12-03,,23,81,2026-12-04,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540792/
+540783,Biedronka,Drogeria,2026-12-03,2026-12-13,21,103,2026-12-03,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540783/
+540780,Biedronka,K-beauty,2026-12-03,2026-12-09,14,30,2026-12-03,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540780/
 540777,Biedronka,"Od czwartku, Z ladą tradycyjną",2026-12-03,2026-12-09,90,819,2026-12-03,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/540777/
 540774,Biedronka,Od czwartku,2026-12-03,2026-12-09,90,811,2026-12-03,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/540774/
-540492,Biedronka,Kawa i herbata - przegląd cen,2026-12-03,2026-12-06,12,15,2026-12-03,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540492/
+540492,Biedronka,Kawa i herbata - przegląd cen,2026-12-03,2026-12-06,12,15,2026-12-03,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540492/
+541419,Lidl,Katalog alkoholi mocnych i win,2026-12-01,2027-01-02,96,284,2026-12-05,2026-12-05,https://blix.pl/sklep/lidl/gazetka/541419/
 540795,Lidl,Katalog alkoholi mocnych i win,2026-12-01,2027-01-02,94,270,2026-12-04,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540795/
 539919,Lidl,Katalog alkoholi mocnych i win,2026-12-01,2027-01-02,94,273,2026-12-02,2026-12-03,https://blix.pl/sklep/lidl/gazetka/539919/
-540189,Kaufland,Katalog dziecięcych marzeń,2026-12-01,2026-12-23,73,373,2026-12-02,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540189/
+540189,Kaufland,Katalog dziecięcych marzeń,2026-12-01,2026-12-23,73,373,2026-12-02,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/540189/
 540150,Biedronka,Zakupowe Inspiracje w Biedronce,2026-12-01,,20,19,2026-12-02,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/540150/
-540120,Biedronka,Niskie ceny i najlepsze promocje,2026-12-01,2026-12-06,3,21,2026-12-02,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540120/
+540120,Biedronka,Niskie ceny i najlepsze promocje,2026-12-01,2026-12-06,3,21,2026-12-02,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540120/
 540006,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-12-01,,19,18,2026-12-02,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/540006/
 539961,Biedronka,Festiwal wędlin,2026-12-01,2026-12-02,4,19,2026-12-02,2026-12-02,https://blix.pl/sklep/biedronka/gazetka/539961/
+541245,Lidl,Katalog,2026-11-30,2026-12-06,76,219,2026-12-05,2026-12-05,https://blix.pl/sklep/lidl/gazetka/541245/
 540750,Lidl,Katalog,2026-11-30,2026-12-06,75,218,2026-12-03,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540750/
 540213,Lidl,Katalog,2026-11-30,2026-12-06,75,218,2026-12-02,2026-12-02,https://blix.pl/sklep/lidl/gazetka/540213/
 540210,Lidl,Oferta od poniedziałku,2026-11-30,2026-12-02,107,626,2026-12-02,2026-12-02,https://blix.pl/sklep/lidl/gazetka/540210/
 539925,Lidl,Oferta od poniedziałku,2026-11-30,2026-12-02,107,625,2026-11-30,2026-11-30,https://blix.pl/sklep/lidl/gazetka/539925/
 539871,Lidl,Katalog,2026-11-30,2026-12-06,74,219,2026-11-30,2026-11-30,https://blix.pl/sklep/lidl/gazetka/539871/
-539814,Lidl,Zakupowe inspiracje w Lidl,2026-11-30,,16,15,2026-11-30,2026-12-04,https://blix.pl/sklep/lidl/gazetka/539814/
+539814,Lidl,Zakupowe inspiracje w Lidl,2026-11-30,,16,15,2026-11-30,2026-12-05,https://blix.pl/sklep/lidl/gazetka/539814/
 539583,Lidl,Oferta od poniedziałku,2026-11-30,2026-12-02,106,612,2026-11-29,2026-11-29,https://blix.pl/sklep/lidl/gazetka/539583/
 539520,Lidl,Katalog,2026-11-30,2026-12-06,72,216,2026-11-28,2026-11-29,https://blix.pl/sklep/lidl/gazetka/539520/
 539148,Lidl,Katalog,2026-11-30,2026-12-06,72,216,2026-11-27,2026-11-27,https://blix.pl/sklep/lidl/gazetka/539148/
 538356,Lidl,Katalog,2026-11-30,2026-12-06,72,215,2026-11-24,2026-11-27,https://blix.pl/sklep/lidl/gazetka/538356/
 537714,Lidl,Katalog,2026-11-30,2026-12-06,72,215,2026-11-23,2026-11-24,https://blix.pl/sklep/lidl/gazetka/537714/
-540159,Kaufland,Świąteczna Lista Zakupów w Kaufland!,2026-11-30,2026-12-06,41,38,2026-12-02,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540159/
+540159,Kaufland,Świąteczna Lista Zakupów w Kaufland!,2026-11-30,2026-12-06,41,38,2026-12-02,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/540159/
 539226,Kaufland,Mocny Start,2026-11-30,2026-12-02,37,351,2026-11-28,2026-12-02,https://blix.pl/sklep/kaufland/gazetka/539226/
-540249,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-11-30,2026-12-05,99,1157,2026-12-02,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540249/
-540243,Biedronka,Od poniedziałku,2026-11-30,2026-12-05,99,1151,2026-12-02,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540243/
-540156,Biedronka,Świąteczna Lista Zakupów w Biedronce!,2026-11-30,2026-12-06,41,39,2026-12-02,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540156/
+540249,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-11-30,2026-12-05,99,1157,2026-12-02,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540249/
+540243,Biedronka,Od poniedziałku,2026-11-30,2026-12-05,99,1151,2026-12-02,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540243/
+540156,Biedronka,Świąteczna Lista Zakupów w Biedronce!,2026-11-30,2026-12-06,41,39,2026-12-02,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540156/
 540117,Biedronka,Festiwal nabiału,2026-11-30,2026-12-02,3,17,2026-12-02,2026-12-02,https://blix.pl/sklep/biedronka/gazetka/540117/
 539868,Biedronka,Dowolny Zaradniak za 10 zł!,2026-11-30,2026-11-30,2,1,2026-11-30,2026-11-30,https://blix.pl/sklep/biedronka/gazetka/539868/
 539757,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-11-30,2026-12-05,96,1132,2026-11-30,2026-11-30,https://blix.pl/sklep/biedronka/gazetka/539757/
 539754,Biedronka,Od poniedziałku,2026-11-30,2026-12-05,96,1125,2026-11-30,2026-11-30,https://blix.pl/sklep/biedronka/gazetka/539754/
 539736,Biedronka,Biedronkowe oszczędności od poniedziałku,2026-11-30,2026-12-02,29,82,2026-11-30,2026-12-02,https://blix.pl/sklep/biedronka/gazetka/539736/
-539616,Biedronka,Czas na Toast!,2026-11-30,2026-12-27,44,156,2026-11-29,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/539616/
+539616,Biedronka,Czas na Toast!,2026-11-30,2026-12-27,44,156,2026-11-29,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/539616/
 539613,Biedronka,Festiwal Nabiału,2026-11-30,2026-12-02,3,18,2026-11-29,2026-12-02,https://blix.pl/sklep/biedronka/gazetka/539613/
-539610,Biedronka,Święta pełne smakołyków,2026-11-30,2026-12-06,6,36,2026-11-29,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/539610/
+539610,Biedronka,Święta pełne smakołyków,2026-11-30,2026-12-06,6,36,2026-11-29,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/539610/
 539607,Biedronka,Cyber poniedziałek,2026-11-30,2026-11-30,9,132,2026-11-29,2026-11-30,https://blix.pl/sklep/biedronka/gazetka/539607/
 539604,Biedronka,Od poniedziałku,2026-11-30,2026-12-05,95,1118,2026-11-29,2026-11-29,https://blix.pl/sklep/biedronka/gazetka/539604/
 539601,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-11-30,2026-12-05,95,1130,2026-11-29,2026-11-29,https://blix.pl/sklep/biedronka/gazetka/539601/
-539322,Biedronka,Warzywa i owoce - przegląd cen i ciekawostki,2026-11-30,2026-12-05,18,28,2026-11-29,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/539322/
-539451,Biedronka,Korzenne smaki na święta - zainspiruj się,2026-11-29,,6,0,2026-11-29,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/539451/
+539322,Biedronka,Warzywa i owoce - przegląd cen i ciekawostki,2026-11-30,2026-12-05,18,28,2026-11-29,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/539322/
+539451,Biedronka,Korzenne smaki na święta - zainspiruj się,2026-11-29,,6,0,2026-11-29,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/539451/
 539190,Kaufland,Oferta Kaufland - SUPER SOBOTA,2026-11-28,2026-11-28,33,291,2026-11-27,2026-11-28,https://blix.pl/sklep/kaufland/gazetka/539190/
-540822,Biedronka,"Hity i inspiracje, od 28.11",2026-11-28,2026-12-16,53,227,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540822/
+540822,Biedronka,"Hity i inspiracje, od 28.11",2026-11-28,2026-12-16,53,227,2026-12-04,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540822/
 539790,Biedronka,"Hity i inspiracje, od 28.11",2026-11-28,2026-12-16,51,236,2026-11-30,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/539790/
 539046,Biedronka,"Hity i inspiracje, od 28.11",2026-11-28,2026-12-16,51,236,2026-11-27,2026-11-29,https://blix.pl/sklep/biedronka/gazetka/539046/
 538722,Lidl,Karta Win,2026-11-27,2026-12-05,48,126,2026-11-27,2026-12-04,https://blix.pl/sklep/lidl/gazetka/538722/
@@ -70,7 +84,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 538635,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,108,623,2026-11-25,2026-11-26,https://blix.pl/sklep/lidl/gazetka/538635/
 538395,Lidl,Oferta od czwartku,2026-11-26,2026-11-28,108,279,2026-11-25,2026-11-25,https://blix.pl/sklep/lidl/gazetka/538395/
 538353,Lidl,Woodford w Lidlu - przygotuj swoje old fashioned!,2026-11-26,2026-11-30,6,0,2026-11-26,2026-11-30,https://blix.pl/sklep/lidl/gazetka/538353/
-540438,Kaufland,Oferta Kaufland: drogeria,2026-11-26,2026-12-23,41,392,2026-12-03,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/540438/
+540438,Kaufland,Oferta Kaufland: drogeria,2026-11-26,2026-12-23,41,392,2026-12-03,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/540438/
 539655,Kaufland,Gazetka Tygodnia,2026-11-26,2026-12-02,71,596,2026-11-30,2026-12-02,https://blix.pl/sklep/kaufland/gazetka/539655/
 538599,Kaufland,Najlepsze promocje!,2026-11-26,2026-12-02,11,0,2026-11-26,2026-12-02,https://blix.pl/sklep/kaufland/gazetka/538599/
 538527,Kaufland,Oferta Kaufland: drogeria,2026-11-26,2026-12-23,41,393,2026-11-25,2026-12-02,https://blix.pl/sklep/kaufland/gazetka/538527/
@@ -132,7 +146,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 537573,Biedronka,Warzywa i owoce - przegląd cen,2026-11-23,2026-11-28,15,22,2026-11-22,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/537573/
 537576,Biedronka,Świąteczne wypieki - zainspiruj się,2026-11-22,,5,0,2026-11-22,2026-11-28,https://blix.pl/sklep/biedronka/gazetka/537576/
 537243,Kaufland,Oferta Kaufland - SUPER SOBOTA,2026-11-21,2026-11-21,33,292,2026-11-20,2026-11-21,https://blix.pl/sklep/kaufland/gazetka/537243/
-540819,Biedronka,"Hity i inspiracje, od 21.11",2026-11-21,2026-12-09,61,325,2026-12-04,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/540819/
+540819,Biedronka,"Hity i inspiracje, od 21.11",2026-11-21,2026-12-09,61,325,2026-12-04,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/540819/
 539745,Biedronka,"Hity i inspiracje, od 21.11",2026-11-21,2026-12-09,59,355,2026-11-30,2026-12-03,https://blix.pl/sklep/biedronka/gazetka/539745/
 539016,Biedronka,"Hity i inspiracje, od 21.11",2026-11-21,2026-12-09,59,360,2026-11-27,2026-11-29,https://blix.pl/sklep/biedronka/gazetka/539016/
 538644,Biedronka,"Hity i inspiracje, od 21.11",2026-11-21,2026-12-09,59,360,2026-11-25,2026-11-26,https://blix.pl/sklep/biedronka/gazetka/538644/
@@ -235,7 +249,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 535281,Biedronka,Od czwartku,2026-11-12,2026-11-18,97,719,2026-11-11,2026-11-11,https://blix.pl/sklep/biedronka/gazetka/535281/
 535032,Biedronka,Codzienne produkty - przegląd cen,2026-11-12,2026-11-14,14,0,2026-11-12,2026-11-14,https://blix.pl/sklep/biedronka/gazetka/535032/
 535059,Kaufland,Katalog dziecięcych marzeń,2026-11-10,2026-12-23,73,365,2026-11-10,2026-11-18,https://blix.pl/sklep/kaufland/gazetka/535059/
-534906,Kaufland,Zabawki,2026-11-10,2026-12-23,27,122,2026-11-10,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/534906/
+534906,Kaufland,Zabawki,2026-11-10,2026-12-23,27,122,2026-11-10,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/534906/
 534807,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-11-10,,19,18,2026-11-10,2026-11-12,https://blix.pl/sklep/biedronka/gazetka/534807/
 534804,Biedronka,Zakupowe Inspiracje w Biedronce,2026-11-10,,20,19,2026-11-10,2026-11-12,https://blix.pl/sklep/biedronka/gazetka/534804/
 535188,Lidl,Oferta od poniedziałku,2026-11-09,2026-11-10,103,546,2026-11-10,2026-11-10,https://blix.pl/sklep/lidl/gazetka/535188/
@@ -313,7 +327,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 533298,Biedronka,Zakupowe Inspiracje w Biedronce,2026-11-03,,20,19,2026-11-03,2026-11-05,https://blix.pl/sklep/biedronka/gazetka/533298/
 533262,Biedronka,Festiwal nabiału,2026-11-03,2026-11-04,3,20,2026-11-03,2026-11-04,https://blix.pl/sklep/biedronka/gazetka/533262/
 533259,Biedronka,Festiwal wędlin,2026-11-03,2026-11-04,2,6,2026-11-03,2026-11-04,https://blix.pl/sklep/biedronka/gazetka/533259/
-540831,Lidl,Katalog zabawek,2026-11-02,2026-12-24,68,286,2026-12-04,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540831/
+540831,Lidl,Katalog zabawek,2026-11-02,2026-12-24,68,286,2026-12-04,2026-12-05,https://blix.pl/sklep/lidl/gazetka/540831/
 539397,Lidl,Katalog alkoholi mocnych,2026-11-02,2026-11-30,31,82,2026-11-27,2026-11-30,https://blix.pl/sklep/lidl/gazetka/539397/
 538041,Lidl,Katalog zabawek,2026-11-02,2026-12-24,68,286,2026-11-24,2026-12-03,https://blix.pl/sklep/lidl/gazetka/538041/
 536640,Lidl,Katalog zabawek,2026-11-02,2026-12-24,68,286,2026-11-18,2026-11-24,https://blix.pl/sklep/lidl/gazetka/536640/
@@ -330,7 +344,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 533010,Lidl,Katalog alkoholi mocnych,2026-11-02,2026-11-30,29,82,2026-11-02,2026-11-06,https://blix.pl/sklep/lidl/gazetka/533010/
 532947,Lidl,Oferta od poniedziałku,2026-11-02,2026-11-04,111,571,2026-11-01,2026-11-01,https://blix.pl/sklep/lidl/gazetka/532947/
 531585,Lidl,Katalog,2026-11-02,2026-11-08,68,203,2026-10-26,2026-11-03,https://blix.pl/sklep/lidl/gazetka/531585/
-537012,Biedronka,Magiczna kraina zabawek,2026-11-02,,101,799,2026-11-18,2026-12-04,https://blix.pl/sklep/biedronka/gazetka/537012/
+537012,Biedronka,Magiczna kraina zabawek,2026-11-02,,101,799,2026-11-18,2026-12-05,https://blix.pl/sklep/biedronka/gazetka/537012/
 536256,Biedronka,Magiczna kraina zabawek,2026-11-02,,101,799,2026-11-17,2026-11-18,https://blix.pl/sklep/biedronka/gazetka/536256/
 535248,Biedronka,Magiczna kraina zabawek,2026-11-02,,101,801,2026-11-10,2026-11-16,https://blix.pl/sklep/biedronka/gazetka/535248/
 534330,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-11-02,2026-11-07,114,1051,2026-11-06,2026-11-07,https://blix.pl/sklep/biedronka/gazetka/534330/
@@ -676,7 +690,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 524442,Biedronka,"Znicze, wkłady i kwiaty",2026-09-21,,17,63,2026-09-28,2026-10-03,https://blix.pl/sklep/biedronka/gazetka/524442/
 526536,Biedronka,"Hity i inspiracje, od 19.09",2026-09-19,2026-10-07,47,287,2026-09-30,2026-10-07,https://blix.pl/sklep/biedronka/gazetka/526536/
 525876,Biedronka,"Hity i inspiracje, od 19.09",2026-09-19,2026-10-07,47,287,2026-09-28,2026-09-30,https://blix.pl/sklep/biedronka/gazetka/525876/
-540525,Lidl,Rewolucja Cenowa!,2026-09-16,2026-12-31,38,224,2026-12-03,2026-12-04,https://blix.pl/sklep/lidl/gazetka/540525/
+540525,Lidl,Rewolucja Cenowa!,2026-09-16,2026-12-31,38,224,2026-12-03,2026-12-05,https://blix.pl/sklep/lidl/gazetka/540525/
 539037,Lidl,Rewolucja Cenowa!,2026-09-16,2026-12-31,38,224,2026-11-27,2026-12-02,https://blix.pl/sklep/lidl/gazetka/539037/
 537591,Lidl,Rewolucja Cenowa!,2026-09-16,2026-12-31,36,214,2026-11-20,2026-11-27,https://blix.pl/sklep/lidl/gazetka/537591/
 536685,Lidl,Rewolucja Cenowa!,2026-09-16,2026-12-31,36,213,2026-11-18,2026-11-20,https://blix.pl/sklep/lidl/gazetka/536685/
@@ -693,6 +707,6 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 525918,Lidl,Rewolucja Cenowa!,2026-08-21,2026-09-30,33,129,2026-09-28,2026-09-30,https://blix.pl/sklep/lidl/gazetka/525918/
 522984,Lidl,Kompletna Wyprawka W Megacenach,2026-07-14,2026-09-30,75,67,2026-09-28,2026-09-30,https://blix.pl/sklep/lidl/gazetka/522984/
 538062,Kaufland,Barek Kauflandu - Oferta andrzejkowa,,2026-11-30,5,16,2026-11-24,2026-11-30,https://blix.pl/sklep/kaufland/gazetka/538062/
-538056,Kaufland,Barek Kauflandu,,2026-12-09,37,171,2026-11-24,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/538056/
+538056,Kaufland,Barek Kauflandu,,2026-12-09,37,171,2026-11-24,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/538056/
 523359,Kaufland,Barek Kauflandu,,2026-09-30,37,153,2026-09-28,2026-09-30,https://blix.pl/sklep/kaufland/gazetka/523359/
-458402,Kaufland,Plakat informacyjny - obowiązywanie gazetek,,2026-12-31,2,0,2026-09-28,2026-12-04,https://blix.pl/sklep/kaufland/gazetka/458402/
+458402,Kaufland,Plakat informacyjny - obowiązywanie gazetek,,2026-12-31,2,0,2026-09-28,2026-12-05,https://blix.pl/sklep/kaufland/gazetka/458402/
