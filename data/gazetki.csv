@@ -2,6 +2,11 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 545235,Lidl,Katalog,2026-12-28,2027-01-03,62,164,2026-12-22,2026-12-22,https://blix.pl/sklep/lidl/gazetka/545235/
 545127,Lidl,Katalog,2026-12-28,2027-01-03,62,164,2026-12-22,2026-12-22,https://blix.pl/sklep/lidl/gazetka/545127/
 545040,Lidl,Katalog,2026-12-28,2027-01-03,61,163,2026-12-21,2026-12-21,https://blix.pl/sklep/lidl/gazetka/545040/
+545469,Biedronka,Czas na Toast!,2026-12-22,2026-12-22,3,4,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545469/
+545463,Biedronka,"Od wtorku, Z ladą tradycyjną",2026-12-22,2026-12-30,90,813,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545463/
+545421,Biedronka,Od wtorku,2026-12-22,2026-12-30,89,800,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545421/
+545373,Biedronka,Top kategorie - przegląd cen,2026-12-22,2026-12-28,13,24,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545373/
+545352,Biedronka,Ulotka alkoholowa,2026-12-22,2026-12-22,3,4,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545352/
 545241,Biedronka,Biedronkowe oszczędności - wielosztuki,2026-12-22,2026-12-23,16,51,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545241/
 545199,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-12-22,,19,18,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545199/
 545193,Biedronka,Zakupowe Inspiracje w Biedronce,2026-12-22,,18,17,2026-12-22,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545193/
@@ -18,7 +23,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 544221,Lidl,Katalog,2026-12-21,2026-12-23,30,66,2026-12-17,2026-12-18,https://blix.pl/sklep/lidl/gazetka/544221/
 543486,Lidl,Katalog,2026-12-21,2026-12-23,31,67,2026-12-16,2026-12-16,https://blix.pl/sklep/lidl/gazetka/543486/
 543168,Lidl,Katalog,2026-12-21,2026-12-23,31,67,2026-12-14,2026-12-14,https://blix.pl/sklep/lidl/gazetka/543168/
-545154,Kaufland,Oferta promocyjna,2026-12-21,2026-12-24,8,3,2026-12-22,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545154/
+545154,Kaufland,Oferta promocyjna,2026-12-21,2026-12-24,8,6,2026-12-22,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545154/
 545070,Kaufland,Mocny Start,2026-12-21,2026-12-23,37,360,2026-12-21,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545070/
 544677,Kaufland,Mocny Start,2026-12-21,2026-12-23,37,361,2026-12-19,2026-12-20,https://blix.pl/sklep/kaufland/gazetka/544677/
 545067,Biedronka,Najlepsze oferty na piwo i alkohole,2026-12-21,2026-12-23,11,0,2026-12-21,2026-12-22,https://blix.pl/sklep/biedronka/gazetka/545067/
@@ -47,7 +52,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 544185,Lidl,"Ulubione smaki na Święta: Żubrówka, Carlo Rossi i Grant’s",2026-12-17,2026-12-23,10,16,2026-12-17,2026-12-22,https://blix.pl/sklep/lidl/gazetka/544185/
 544044,Lidl,Oferta od czwartku,2026-12-17,2026-12-20,125,733,2026-12-16,2026-12-17,https://blix.pl/sklep/lidl/gazetka/544044/
 543813,Lidl,Oferta od czwartku,2026-12-17,2026-12-20,124,727,2026-12-16,2026-12-16,https://blix.pl/sklep/lidl/gazetka/543813/
-545334,Kaufland,Gazetka Tygodnia,2026-12-17,2026-12-23,67,0,2026-12-22,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545334/
+545334,Kaufland,Gazetka Tygodnia,2026-12-17,2026-12-23,67,645,2026-12-22,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545334/
 545088,Kaufland,Gazetka Tygodnia,2026-12-17,2026-12-23,67,645,2026-12-22,2026-12-22,https://blix.pl/sklep/kaufland/gazetka/545088/
 544947,Kaufland,Gazetka Tygodnia,2026-12-17,2026-12-23,67,647,2026-12-21,2026-12-21,https://blix.pl/sklep/kaufland/gazetka/544947/
 544785,Kaufland,Gazetka Tygodnia,2026-12-17,2026-12-23,67,698,2026-12-18,2026-12-20,https://blix.pl/sklep/kaufland/gazetka/544785/
