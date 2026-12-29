@@ -1,16 +1,24 @@
 gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobranie,url
 545889,Lidl,Katalog,2027-01-04,2027-01-09,55,148,2026-12-28,2026-12-29,https://blix.pl/sklep/lidl/gazetka/545889/
+546249,Lidl,Gazetka od środy,2026-12-30,2027-01-02,89,429,2026-12-29,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546249/
 546087,Lidl,Musujące hity na Sylwestra!,2026-12-30,2026-12-31,16,25,2026-12-29,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546087/
+546216,Kaufland,Barek Kauflandu,2026-12-29,2027-01-13,41,185,2026-12-29,2026-12-29,https://blix.pl/sklep/kaufland/gazetka/546216/
+546135,Biedronka,Zakupowe Inspiracje - produkty do domu i dodatki modowe,2026-12-29,,19,18,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546135/
+546129,Biedronka,Zakupowe Inspiracje w Biedronka,2026-12-29,,18,17,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546129/
 546117,Biedronka,Festiwal nabiału,2026-12-29,2027-01-02,5,22,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546117/
+546138,Lidl,Oferta od poniedziałku,2026-12-28,2027-01-02,79,437,2026-12-29,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546138/
 546009,Lidl,Oferta od poniedziałku,2026-12-28,2027-01-02,79,437,2026-12-28,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546009/
 545859,Lidl,Oferta od poniedziałku,2026-12-28,2026-12-28,79,444,2026-12-27,2026-12-27,https://blix.pl/sklep/lidl/gazetka/545859/
-545772,Lidl,Wybierz coś dla siebie!,2026-12-28,2026-12-30,11,9,2026-12-28,2026-12-29,https://blix.pl/sklep/lidl/gazetka/545772/
+545772,Lidl,Wybierz coś dla siebie!,2026-12-28,2026-12-31,11,9,2026-12-28,2026-12-29,https://blix.pl/sklep/lidl/gazetka/545772/
 545235,Lidl,Katalog,2026-12-28,2027-01-03,62,164,2026-12-22,2026-12-29,https://blix.pl/sklep/lidl/gazetka/545235/
 545127,Lidl,Katalog,2026-12-28,2027-01-03,62,164,2026-12-22,2026-12-22,https://blix.pl/sklep/lidl/gazetka/545127/
 545040,Lidl,Katalog,2026-12-28,2027-01-03,61,163,2026-12-21,2026-12-21,https://blix.pl/sklep/lidl/gazetka/545040/
 546096,Kaufland,Gazetka Tygodnia,2026-12-28,2026-12-31,59,645,2026-12-29,2026-12-29,https://blix.pl/sklep/kaufland/gazetka/546096/
 545949,Kaufland,Gazetka Tygodnia,2026-12-28,2026-12-31,59,645,2026-12-28,2026-12-28,https://blix.pl/sklep/kaufland/gazetka/545949/
 545298,Kaufland,Oferta Kaufland - Non Food,2026-12-28,2027-01-05,17,116,2026-12-25,2026-12-29,https://blix.pl/sklep/kaufland/gazetka/545298/
+546258,Biedronka,Od poniedziałku,2026-12-28,2027-01-02,89,0,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546258/
+546180,Biedronka,"Hity i inspiracje, od 28.12",2026-12-28,2027-01-13,47,263,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546180/
+546126,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-12-28,2027-01-02,87,1111,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546126/
 545943,Biedronka,Biedronkowe oszczędności od poniedziałku,2026-12-28,2026-12-30,23,62,2026-12-28,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545943/
 545916,Biedronka,Czas na toast,2026-12-28,2026-12-31,40,139,2026-12-28,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545916/
 545895,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-12-28,2027-01-02,87,1113,2026-12-28,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545895/
@@ -22,6 +30,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 545802,Biedronka,"Hity i inspiracje, od 28.12",2026-12-28,2027-01-13,47,263,2026-12-24,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545802/
 544449,Lidl,"Nowy Rok w dobrym stylu – Glenfiddich, Jägermeister, Aperol, Cointreau",2026-12-27,2026-12-31,7,3,2026-12-27,2026-12-29,https://blix.pl/sklep/lidl/gazetka/544449/
 545061,Kaufland,Zimowe chwile przy wspólnym stole – Bols Marine i Becherovka,2026-12-27,2026-12-31,6,6,2026-12-27,2026-12-29,https://blix.pl/sklep/kaufland/gazetka/545061/
+546192,Biedronka,Warzywa i owoce - przegląd cen i ciekawostki,2026-12-27,2027-01-02,15,20,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546192/
 545724,Biedronka,Domowe mocktaile i napoje bezalkoholowe - sprawdź przepisy!,2026-12-27,,6,0,2026-12-27,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545724/
 545403,Biedronka,Warzywa i owoce - przegląd cen i ciekawostki,2026-12-27,2027-01-02,16,23,2026-12-28,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545403/
 545355,Biedronka,Przekąski i napoje - przegląd cen,2026-12-27,2026-12-31,16,27,2026-12-27,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/545355/
@@ -155,6 +164,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 542625,Lidl,Top Produkty!,2026-12-13,2026-12-20,12,15,2026-12-13,2026-12-20,https://blix.pl/sklep/lidl/gazetka/542625/
 543039,Biedronka,Zimowe obiady z jednej patelni lub garnka,2026-12-13,,6,0,2026-12-13,2026-12-19,https://blix.pl/sklep/biedronka/gazetka/543039/
 542931,Kaufland,Oferta Kaufland - SUPER WEEKEND,2026-12-12,2026-12-13,31,257,2026-12-11,2026-12-13,https://blix.pl/sklep/kaufland/gazetka/542931/
+546183,Biedronka,"Hity i inspiracje, od 12.12",2026-12-12,2027-01-02,58,231,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546183/
 544950,Biedronka,"Hity i inspiracje, od 12.12",2026-12-12,2027-01-02,60,352,2026-12-21,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/544950/
 544911,Biedronka,"Hity i inspiracje, od 12.12",2026-12-12,2027-01-02,60,352,2026-12-20,2026-12-20,https://blix.pl/sklep/biedronka/gazetka/544911/
 544848,Biedronka,"Hity i inspiracje, od 12.12",2026-12-12,2027-01-02,58,371,2026-12-18,2026-12-19,https://blix.pl/sklep/biedronka/gazetka/544848/
