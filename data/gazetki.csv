@@ -1,10 +1,14 @@
 gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobranie,url
 546318,Lidl,Katalog,2027-01-04,2027-01-09,57,149,2026-12-29,2026-12-30,https://blix.pl/sklep/lidl/gazetka/546318/
 545889,Lidl,Katalog,2027-01-04,2027-01-09,55,148,2026-12-28,2026-12-29,https://blix.pl/sklep/lidl/gazetka/545889/
+546663,Lidl,Gazetka od środy,2026-12-30,2027-01-02,91,510,2026-12-30,2026-12-30,https://blix.pl/sklep/lidl/gazetka/546663/
 546369,Lidl,Gazetka od środy,2026-12-30,2027-01-02,90,509,2026-12-30,2026-12-30,https://blix.pl/sklep/lidl/gazetka/546369/
 546315,Lidl,Gazetka od środy,2026-12-30,2027-01-02,89,508,2026-12-29,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546315/
 546249,Lidl,Gazetka od środy,2026-12-30,2027-01-02,89,429,2026-12-29,2026-12-29,https://blix.pl/sklep/lidl/gazetka/546249/
 546087,Lidl,Musujące hity na Sylwestra!,2026-12-30,2026-12-31,16,25,2026-12-29,2026-12-30,https://blix.pl/sklep/lidl/gazetka/546087/
+546666,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-12-30,2027-01-05,97,1160,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546666/
+546660,Biedronka,"Od środy, Z ladą tradycyjną",2026-12-30,2027-01-05,85,941,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546660/
+546657,Biedronka,Od środy,2026-12-30,2027-01-05,85,940,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546657/
 546357,Biedronka,"Od środy, Z ladą tradycyjną",2026-12-30,2027-01-05,81,930,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546357/
 546354,Biedronka,Od środy,2026-12-30,2027-01-05,81,927,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546354/
 546351,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-12-30,2027-01-05,91,1141,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546351/
@@ -28,6 +32,7 @@ gazetka_id,sklep,nazwa,od,do,strony,liczba_ofert,pierwsze_pobranie,ostatnie_pobr
 546096,Kaufland,Gazetka Tygodnia,2026-12-28,2026-12-31,59,645,2026-12-29,2026-12-29,https://blix.pl/sklep/kaufland/gazetka/546096/
 545949,Kaufland,Gazetka Tygodnia,2026-12-28,2026-12-31,59,645,2026-12-28,2026-12-28,https://blix.pl/sklep/kaufland/gazetka/545949/
 545298,Kaufland,Oferta Kaufland - Non Food,2026-12-28,2027-01-05,17,116,2026-12-25,2026-12-30,https://blix.pl/sklep/kaufland/gazetka/545298/
+546669,Biedronka,Od poniedziałku,2026-12-28,2027-01-02,101,1129,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546669/
 546348,Biedronka,Od poniedziałku,2026-12-28,2027-01-02,93,1089,2026-12-30,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546348/
 546264,Biedronka,"Od poniedziałku, Z ladą tradycyjną",2026-12-28,2027-01-02,89,1121,2026-12-29,2026-12-30,https://blix.pl/sklep/biedronka/gazetka/546264/
 546258,Biedronka,Od poniedziałku,2026-12-28,2027-01-02,89,1112,2026-12-29,2026-12-29,https://blix.pl/sklep/biedronka/gazetka/546258/
